@@ -154,6 +154,7 @@ This repository tracks my Data Structures & Algorithms journey using Java.
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0584-find-customer-referee](https://github.com/Yash-coder0/dsa-java/tree/main/0584-find-customer-referee/) | Easy |
 | [1084-sales-analysis-iii](https://github.com/Yash-coder0/dsa-java/tree/main/1084-sales-analysis-iii/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/Yash-coder0/dsa-java/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## Number Theory
