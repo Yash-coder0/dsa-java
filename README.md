@@ -43,6 +43,7 @@ This repository tracks my Data Structures & Algorithms journey using Java.
 | [0055-jump-game](https://github.com/Yash-coder0/dsa-java/tree/main/0055-jump-game/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Yash-coder0/dsa-java/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Yash-coder0/dsa-java/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0283-move-zeroes](https://github.com/Yash-coder0/dsa-java/tree/main/0283-move-zeroes/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Yash-coder0/dsa-java/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Yash-coder0/dsa-java/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0832-flipping-an-image](https://github.com/Yash-coder0/dsa-java/tree/main/0832-flipping-an-image/) | Easy |
@@ -105,6 +106,7 @@ This repository tracks my Data Structures & Algorithms journey using Java.
 | [0061-rotate-list](https://github.com/Yash-coder0/dsa-java/tree/main/0061-rotate-list/) | Medium |
 | [0148-sort-list](https://github.com/Yash-coder0/dsa-java/tree/main/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/Yash-coder0/dsa-java/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0283-move-zeroes](https://github.com/Yash-coder0/dsa-java/tree/main/0283-move-zeroes/) | Easy |
 | [0832-flipping-an-image](https://github.com/Yash-coder0/dsa-java/tree/main/0832-flipping-an-image/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
