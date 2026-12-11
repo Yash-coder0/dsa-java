@@ -1,6 +1,5 @@
 class Solution {
     public int removeDuplicates(int[] nums) {
-        int c = 0;
         int i = 0;
         int j = 1;
         int n = nums.length;
@@ -10,10 +9,9 @@ class Solution {
                 j++;
             }else {
                 i++;
-                c++;
                 nums[i] = nums[j];
             }
         }
-        return c + 1;
+        return i + 1;
     }
 }
