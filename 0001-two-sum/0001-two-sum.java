@@ -22,3 +22,28 @@ class Solution {
         return new int[]{-1,-1};
     }
 }
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int n = sc.nextInt();
+//         int[] arr = new int[n];
+//         for(int i = 0; i < n; i++) {
+//             arr[i] = sc.nextInt();
+//         }
+//         int target = sc.nextInt();
+
+//         HashMap<Integer, Integer> map = new HashMap<Integer, Integer>();
+//         for(int i = 0; i < n; i++) {
+//             int diff = target - nums[i];
+//             if(map.containsKey(diff)) {
+//                 return new int[]{i,map.get(diff)};
+//             }else {
+//                 map.put(nums[i], i);
+//             }
+//         }
+
+//         return new int[]{-1, -1};
+//     }
+// }
