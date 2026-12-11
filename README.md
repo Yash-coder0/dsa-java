@@ -44,6 +44,7 @@ This repository tracks my Data Structures & Algorithms journey using Java.
 | [0073-set-matrix-zeroes](https://github.com/Yash-coder0/dsa-java/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Yash-coder0/dsa-java/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Yash-coder0/dsa-java/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0485-max-consecutive-ones](https://github.com/Yash-coder0/dsa-java/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0832-flipping-an-image](https://github.com/Yash-coder0/dsa-java/tree/main/0832-flipping-an-image/) | Easy |
 | [1389-create-target-array-in-the-given-order](https://github.com/Yash-coder0/dsa-java/tree/main/1389-create-target-array-in-the-given-order/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Yash-coder0/dsa-java/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
